@@ -1,0 +1,27 @@
+name: snake_game
+description: A simple snake game in Flutter
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.5.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: "^0.13.1"
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/logo.png" # Your logo file path
+  adaptive_icon_background: "#FFFFFF" # Optional: background color
+  adaptive_icon_foreground: "assets/logo.png" # Optional
+flutter:
+  uses-material-design: true
